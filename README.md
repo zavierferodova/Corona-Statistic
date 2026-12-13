@@ -28,11 +28,5 @@ npm run start
 ```
 
 ## Application User Interface
-![Top](https://github.com/zavierferodova/Corona-Statistic/blob/master/screenshot/top.png?raw=true)
-<p align="center">Top</p>
-
-![Doughnut Statistic](https://github.com/zavierferodova/Corona-Statistic/blob/master/screenshot/doughnut-statistic.png?raw=true)
-<p align="center">Doughnut Statistic</p>
-
-![Prevention](https://github.com/zavierferodova/Corona-Statistic/blob/master/screenshot/prevention.png?raw=true)
-<p align="center">Prevention</p>
+![Corona Statistic Full Page](./screenshot/full-page.png)
+<p align="center">Corona Statistic Full Page</p>
